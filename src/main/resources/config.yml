@@ -1,0 +1,27 @@
+# KazeFZ 权限分支插件配置
+# 支持热重载: /fz reload
+
+# 消息配置
+messages:
+  prefix: "&6[KazeFZ] &r"
+  
+  # 分支组操作
+  branch-created: "&a成功创建分支组: &e{name}"
+  branch-deleted: "&c已删除分支组: &e{name}"
+  branch-not-found: "&c分支组 &e{name} &c不存在"
+  branch-exists: "&c分支组 &e{name} &c已存在"
+  
+  # 命令执行
+  executed-commands: "&a已为玩家 &e{player} &a执行分支组 &e{branch}"
+  executed-count: "&7执行了 &f{count} &7条符合权限的命令"
+  no-matching-commands: "&e玩家 &f{player} &e没有符合权限的命令可执行"
+  
+  # 输入提示
+  input-permission-prompt: "&e请在聊天框中输入所需权限:"
+  input-command-prompt: "&e请在聊天框中输入要执行的命令:"
+  input-cancelled: "&c已取消输入"
+  
+  # 错误消息
+  no-permission: "&c你没有权限执行此命令"
+  player-only: "&c此命令只能由玩家执行"
+  player-not-online: "&c玩家 &e{player} &c不在线"

@@ -1,0 +1,26 @@
+name: KazeFZ
+version: '${project.version}'
+main: com.kazemar.kazefz.KazeFZ
+api-version: '1.21'
+description: 权限分支执行插件 - 根据玩家权限执行不同命令
+
+author: Kazemar
+website: https://github.com/kazemar
+
+softdepend:
+  - PermissionGroup
+
+commands:
+  fz:
+    description: 权限分支管理命令
+    usage: /fz <create|edit|delete|open|list|reload|enable|disable|help> [参数]
+    permission: kazefz.use
+    aliases: [branch, fenzi]
+
+permissions:
+  kazefz.use:
+    description: 使用fz open命令
+    default: op
+  kazefz.admin:
+    description: 管理权限分支 (创建/编辑/删除/热载入)
+    default: op
